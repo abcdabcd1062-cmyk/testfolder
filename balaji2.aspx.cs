@@ -1,17 +1,28 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Web;
-using System.Web.UI;
-using System.Web.UI.WebControls;
 
 namespace testfolder
 {
     public partial class balaji2 : System.Web.UI.Page
     {
-        protected void Page_Load(object sender, EventArgs e)
+        protected void btnClick_Click(object sender, EventArgs e)
         {
+            lblMessage.Text = "Button Clicked Successfully!";
+        }
 
+        protected void btnSubmit_Click(object sender, EventArgs e)
+        {
+            lblResult.Text = "Welcome " + TextBox1.Text;
+        }
+        protected void btnCheck_Click(object sender, EventArgs e)
+        {
+            if (chkAgree.Checked == true)
+            {
+                lblCheckResult.Text = "Thank You! You Agreed.";
+            }
+            else
+            {
+                lblCheckResult.Text = "Please Agree to Terms and Conditions.";
+            }
         }
     }
 }
